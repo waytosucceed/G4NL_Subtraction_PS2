@@ -1,0 +1,1210 @@
+{
+  "heading": "Subtraction patterns over increasing place values",
+  "topics": [
+    {
+      "heading": "Subtraction patterns over increasing place values",
+      "questions": [
+        {
+          "questionNo": 1,
+          "question": "Sophie tracked how many apples were sold each hour. Fill in the missing number and complete the pattern:",
+          "inputBox": {
+            "row1": [
+              {
+                "operand": ""
+              },
+              {
+                "operand": "-"
+              },
+              {
+                "operand": "5"
+              },
+              {
+                "operand": "="
+              },
+              {
+                "operand": "1"
+              }
+            ],
+            "row2": [
+              {
+                "operand": ""
+              },
+              {
+                "operand": "-"
+              },
+              {
+                "operand": "50"
+              },
+              {
+                "operand": "="
+              },
+              {
+                "operand": "10"
+              }
+            ],
+            "row3": [
+              {
+                "operand": ""
+              },
+              {
+                "operand": "-"
+              },
+              {
+                "operand": "500"
+              },
+              {
+                "operand": "="
+              },
+              {
+                "operand": "100"
+              }
+            ],
+            "row4": [
+              {
+                "operand": ""
+              },
+              {
+                "operand": "-"
+              },
+              {
+                "operand": "5000"
+              },
+              {
+                "operand": "="
+              },
+              {
+                "operand": "1000"
+              }
+            ]
+          },
+          "answer": [
+            "6",
+            "60",
+            "600",
+            "6000"
+          ]
+        },
+        {
+          "questionNo": 2,
+          "question": "Every hour, Sophie recorded the number of oranges sold. Find the missing numbers to complete the subtraction pattern.",
+          "inputBox": {
+            "row1": [
+              {
+                "operand": "5"
+              },
+              {
+                "operand": "-"
+              },
+              {
+                "operand": "4"
+              },
+              {
+                "operand": "="
+              },
+              {
+                "operand": ""
+              }
+            ],
+            "row2": [
+              {
+                "operand": "50"
+              },
+              {
+                "operand": "-"
+              },
+              {
+                "operand": "40"
+              },
+              {
+                "operand": "="
+              },
+              {
+                "operand": ""
+              }
+            ],
+            "row3": [
+              {
+                "operand": "500"
+              },
+              {
+                "operand": "-"
+              },
+              {
+                "operand": "400"
+              },
+              {
+                "operand": "="
+              },
+              {
+                "operand": ""
+              }
+            ],
+            "row4": [
+              {
+                "operand": "5000"
+              },
+              {
+                "operand": "-"
+              },
+              {
+                "operand": "4000"
+              },
+              {
+                "operand": "="
+              },
+              {
+                "operand": ""
+              }
+            ]
+          },
+          "answer": [
+            "1",
+            "10",
+            "100",
+            "1000"
+          ]
+        },
+        {
+          "questionNo": 3,
+          "question": "Help Sophie complete the subtraction pattern by filling in the missing numbers:",
+          "inputBox": {
+            "row1": [
+              {
+                "operand": "7"
+              },
+              {
+                "operand": "-"
+              },
+              {
+                "operand": ""
+              },
+              {
+                "operand": "="
+              },
+              {
+                "operand": "6"
+              }
+            ],
+            "row2": [
+              {
+                "operand": "70"
+              },
+              {
+                "operand": "-"
+              },
+              {
+                "operand": ""
+              },
+              {
+                "operand": "="
+              },
+              {
+                "operand": "60"
+              }
+            ],
+            "row3": [
+              {
+                "operand": "700"
+              },
+              {
+                "operand": "-"
+              },
+              {
+                "operand": ""
+              },
+              {
+                "operand": "="
+              },
+              {
+                "operand": "600"
+              }
+            ],
+            "row4": [
+              {
+                "operand": "7000"
+              },
+              {
+                "operand": "-"
+              },
+              {
+                "operand": ""
+              },
+              {
+                "operand": "="
+              },
+              {
+                "operand": "6000"
+              }
+            ]
+          },
+          "answer": [
+            "1",
+            "10",
+            "100",
+            "1000"
+          ]
+        },
+        {
+          "questionNo": 4,
+          "question": "Snack packets are selling fast all day. Fill in the missing numbers to complete the pattern Sophie recorded:",
+          "inputBox": {
+            "row1": [
+              {
+                "operand": ""
+              },
+              {
+                "operand": "-"
+              },
+              {
+                "operand": "2"
+              },
+              {
+                "operand": "="
+              },
+              {
+                "operand": "1"
+              }
+            ],
+            "row2": [
+              {
+                "operand": ""
+              },
+              {
+                "operand": "-"
+              },
+              {
+                "operand": "20"
+              },
+              {
+                "operand": "="
+              },
+              {
+                "operand": "10"
+              }
+            ],
+            "row3": [
+              {
+                "operand": ""
+              },
+              {
+                "operand": "-"
+              },
+              {
+                "operand": "200"
+              },
+              {
+                "operand": "="
+              },
+              {
+                "operand": "100"
+              }
+            ],
+            "row4": [
+              {
+                "operand": ""
+              },
+              {
+                "operand": "-"
+              },
+              {
+                "operand": "2000"
+              },
+              {
+                "operand": "="
+              },
+              {
+                "operand": "1000"
+              }
+            ]
+          },
+          "answer": [
+            "3",
+            "30",
+            "300",
+            "3000"
+          ]
+        },
+        {
+          "questionNo": 5,
+          "question": "Juice cartons were sold at a steady rate. Complete the subtraction pattern by filling in the missing number:",
+          "inputBox": {
+            "row1": [
+              {
+                "operand": "9"
+              },
+              {
+                "operand": "-"
+              },
+              {
+                "operand": "4"
+              },
+              {
+                "operand": "="
+              },
+              {
+                "operand": ""
+              }
+            ],
+            "row2": [
+              {
+                "operand": "90"
+              },
+              {
+                "operand": "-"
+              },
+              {
+                "operand": "40"
+              },
+              {
+                "operand": "="
+              },
+              {
+                "operand": ""
+              }
+            ],
+            "row3": [
+              {
+                "operand": "900"
+              },
+              {
+                "operand": "-"
+              },
+              {
+                "operand": "400"
+              },
+              {
+                "operand": "="
+              },
+              {
+                "operand": ""
+              }
+            ],
+            "row4": [
+              {
+                "operand": "9000"
+              },
+              {
+                "operand": "-"
+              },
+              {
+                "operand": "4000"
+              },
+              {
+                "operand": "="
+              },
+              {
+                "operand": ""
+              }
+            ]
+          },
+          "answer": [
+            "5",
+            "50",
+            "500",
+            "5000"
+          ]
+        },
+        {
+          "questionNo": 6,
+          "question": "Water bottles are sold every hour. Help Sophie find the missing numbers to complete the pattern:",
+          "inputBox": {
+            "row1": [
+              {
+                "operand": "8"
+              },
+              {
+                "operand": "-"
+              },
+              {
+                "operand": "1"
+              },
+              {
+                "operand": "="
+              },
+              {
+                "operand": ""
+              }
+            ],
+            "row2": [
+              {
+                "operand": "80"
+              },
+              {
+                "operand": "-"
+              },
+              {
+                "operand": "10"
+              },
+              {
+                "operand": "="
+              },
+              {
+                "operand": ""
+              }
+            ],
+            "row3": [
+              {
+                "operand": "800"
+              },
+              {
+                "operand": "-"
+              },
+              {
+                "operand": "100"
+              },
+              {
+                "operand": "="
+              },
+              {
+                "operand": ""
+              }
+            ],
+            "row4": [
+              {
+                "operand": "8000"
+              },
+              {
+                "operand": "-"
+              },
+              {
+                "operand": "1000"
+              },
+              {
+                "operand": "="
+              },
+              {
+                "operand": ""
+              }
+            ]
+          },
+          "answer": [
+            "7",
+            "70",
+            "700",
+            "7000"
+          ]
+        },
+        {
+          "questionNo": 7,
+          "question": "Bread loaves in the bakery are selling quickly. Fill in the missing numbers to complete Sophie’s subtraction pattern:",
+          "inputBox": {
+            "row1": [
+              {
+                "operand": "4"
+              },
+              {
+                "operand": "-"
+              },
+              {
+                "operand": ""
+              },
+              {
+                "operand": "="
+              },
+              {
+                "operand": "1"
+              }
+            ],
+            "row2": [
+              {
+                "operand": "40"
+              },
+              {
+                "operand": "-"
+              },
+              {
+                "operand": ""
+              },
+              {
+                "operand": "="
+              },
+              {
+                "operand": "10"
+              }
+            ],
+            "row3": [
+              {
+                "operand": "400"
+              },
+              {
+                "operand": "-"
+              },
+              {
+                "operand": ""
+              },
+              {
+                "operand": "="
+              },
+              {
+                "operand": "100"
+              }
+            ],
+            "row4": [
+              {
+                "operand": "4000"
+              },
+              {
+                "operand": "-"
+              },
+              {
+                "operand": ""
+              },
+              {
+                "operand": "="
+              },
+              {
+                "operand": "1000"
+              }
+            ]
+          },
+          "answer": [
+            "3",
+            "30",
+            "300",
+            "3000"
+          ]
+        },
+        {
+          "questionNo": 8,
+          "question": "Cookie packs are flying off the shelves! Help Sophie complete the pattern by filling in the missing numbers:",
+          "inputBox": {
+            "row1": [
+              {
+                "operand": "7"
+              },
+              {
+                "operand": "-"
+              },
+              {
+                "operand": "6"
+              },
+              {
+                "operand": "="
+              },
+              {
+                "operand": ""
+              }
+            ],
+            "row2": [
+              {
+                "operand": "70"
+              },
+              {
+                "operand": "-"
+              },
+              {
+                "operand": "60"
+              },
+              {
+                "operand": "="
+              },
+              {
+                "operand": ""
+              }
+            ],
+            "row3": [
+              {
+                "operand": "700"
+              },
+              {
+                "operand": "-"
+              },
+              {
+                "operand": "600"
+              },
+              {
+                "operand": "="
+              },
+              {
+                "operand": ""
+              }
+            ],
+            "row4": [
+              {
+                "operand": "7000"
+              },
+              {
+                "operand": "-"
+              },
+              {
+                "operand": "6000"
+              },
+              {
+                "operand": "="
+              },
+              {
+                "operand": ""
+              }
+            ]
+          },
+          "answer": [
+            "1",
+            "10",
+            "100",
+            "1000"
+          ]
+        },
+        {
+          "questionNo": 9,
+          "question": "Jars of jam are selling steadily. Fill in the missing numbers to complete the subtraction pattern:",
+          "inputBox": {
+            "row1": [
+              {
+                "operand": "9"
+              },
+              {
+                "operand": "-"
+              },
+              {
+                "operand": "1"
+              },
+              {
+                "operand": "="
+              },
+              {
+                "operand": ""
+              }
+            ],
+            "row2": [
+              {
+                "operand": "90"
+              },
+              {
+                "operand": "-"
+              },
+              {
+                "operand": "10"
+              },
+              {
+                "operand": "="
+              },
+              {
+                "operand": ""
+              }
+            ],
+            "row3": [
+              {
+                "operand": "900"
+              },
+              {
+                "operand": "-"
+              },
+              {
+                "operand": "100"
+              },
+              {
+                "operand": "="
+              },
+              {
+                "operand": ""
+              }
+            ],
+            "row4": [
+              {
+                "operand": "9000"
+              },
+              {
+                "operand": "-"
+              },
+              {
+                "operand": "1000"
+              },
+              {
+                "operand": "="
+              },
+              {
+                "operand": ""
+              }
+            ]
+          },
+          "answer": [
+            "8",
+            "80",
+            "800",
+            "8000"
+          ]
+        },
+        {
+          "questionNo": 10,
+          "question": "Soda bottles are sold every hour. Help Sophie find the missing numbers and complete the pattern:",
+          "inputBox": {
+            "row1": [
+              {
+                "operand": "6"
+              },
+              {
+                "operand": "-"
+              },
+              {
+                "operand": ""
+              },
+              {
+                "operand": "="
+              },
+              {
+                "operand": "4"
+              }
+            ],
+            "row2": [
+              {
+                "operand": "60"
+              },
+              {
+                "operand": "-"
+              },
+              {
+                "operand": ""
+              },
+              {
+                "operand": "="
+              },
+              {
+                "operand": "40"
+              }
+            ],
+            "row3": [
+              {
+                "operand": "600"
+              },
+              {
+                "operand": "-"
+              },
+              {
+                "operand": ""
+              },
+              {
+                "operand": "="
+              },
+              {
+                "operand": "400"
+              }
+            ],
+            "row4": [
+              {
+                "operand": "6000"
+              },
+              {
+                "operand": "-"
+              },
+              {
+                "operand": ""
+              },
+              {
+                "operand": "="
+              },
+              {
+                "operand": "4000"
+              }
+            ]
+          },
+          "answer": [
+            "2",
+            "20",
+            "200",
+            "2000"
+          ]
+        },
+        {
+          "questionNo": 11,
+          "question": "Milk cartons are selling at a steady pace. Fill in the missing numbers to complete the pattern Sophie tracked:",
+          "inputBox": {
+            "row1": [
+              {
+                "operand": "6"
+              },
+              {
+                "operand": "-"
+              },
+              {
+                "operand": "3"
+              },
+              {
+                "operand": "="
+              },
+              {
+                "operand": ""
+              }
+            ],
+            "row2": [
+              {
+                "operand": "60"
+              },
+              {
+                "operand": "-"
+              },
+              {
+                "operand": "30"
+              },
+              {
+                "operand": "="
+              },
+              {
+                "operand": ""
+              }
+            ],
+            "row3": [
+              {
+                "operand": "600"
+              },
+              {
+                "operand": "-"
+              },
+              {
+                "operand": "300"
+              },
+              {
+                "operand": "="
+              },
+              {
+                "operand": ""
+              }
+            ],
+            "row4": [
+              {
+                "operand": "6000"
+              },
+              {
+                "operand": "-"
+              },
+              {
+                "operand": "3000"
+              },
+              {
+                "operand": "="
+              },
+              {
+                "operand": ""
+              }
+            ]
+          },
+          "answer": [
+            "3",
+            "30",
+            "300",
+            "3000"
+          ]
+        },
+        {
+          "questionNo": 12,
+          "question": "Packets of rice are sold evenly throughout the day. Help Sophie complete the subtraction pattern by filling in the missing numbers:",
+          "inputBox": {
+            "row1": [
+              {
+                "operand": "9"
+              },
+              {
+                "operand": "-"
+              },
+              {
+                "operand": ""
+              },
+              {
+                "operand": "="
+              },
+              {
+                "operand": "1"
+              }
+            ],
+            "row2": [
+              {
+                "operand": "90"
+              },
+              {
+                "operand": "-"
+              },
+              {
+                "operand": ""
+              },
+              {
+                "operand": "="
+              },
+              {
+                "operand": "10"
+              }
+            ],
+            "row3": [
+              {
+                "operand": "900"
+              },
+              {
+                "operand": "-"
+              },
+              {
+                "operand": ""
+              },
+              {
+                "operand": "="
+              },
+              {
+                "operand": "100"
+              }
+            ],
+            "row4": [
+              {
+                "operand": "9000"
+              },
+              {
+                "operand": "-"
+              },
+              {
+                "operand": ""
+              },
+              {
+                "operand": "="
+              },
+              {
+                "operand": "1000"
+              }
+            ]
+          },
+          "answer": [
+            "8",
+            "80",
+            "800",
+            "8000"
+          ]
+        },
+        {
+          "questionNo": 13,
+          "question": "Soup cans are sold regularly. Fill in the missing numbers to complete Sophie’s subtraction pattern:",
+          "inputBox": {
+            "row1": [
+              {
+                "operand": "8"
+              },
+              {
+                "operand": "-"
+              },
+              {
+                "operand": ""
+              },
+              {
+                "operand": "="
+              },
+              {
+                "operand": "5"
+              }
+            ],
+            "row2": [
+              {
+                "operand": "80"
+              },
+              {
+                "operand": "-"
+              },
+              {
+                "operand": ""
+              },
+              {
+                "operand": "="
+              },
+              {
+                "operand": "50"
+              }
+            ],
+            "row3": [
+              {
+                "operand": "800"
+              },
+              {
+                "operand": "-"
+              },
+              {
+                "operand": ""
+              },
+              {
+                "operand": "="
+              },
+              {
+                "operand": "500"
+              }
+            ],
+            "row4": [
+              {
+                "operand": "8000"
+              },
+              {
+                "operand": "-"
+              },
+              {
+                "operand": ""
+              },
+              {
+                "operand": "="
+              },
+              {
+                "operand": "5000"
+              }
+            ]
+          },
+          "answer": [
+            "3",
+            "30",
+            "300",
+            "3000"
+          ]
+        },
+        {
+          "questionNo": 14,
+          "question": "Soda bottles are selling fast. Help Sophie find the missing numbers to complete the pattern:",
+          "inputBox": {
+            "row1": [
+              {
+                "operand": "9"
+              },
+              {
+                "operand": "-"
+              },
+              {
+                "operand": ""
+              },
+              {
+                "operand": "="
+              },
+              {
+                "operand": "7"
+              }
+            ],
+            "row2": [
+              {
+                "operand": "90"
+              },
+              {
+                "operand": "-"
+              },
+              {
+                "operand": ""
+              },
+              {
+                "operand": "="
+              },
+              {
+                "operand": "70"
+              }
+            ],
+            "row3": [
+              {
+                "operand": "900"
+              },
+              {
+                "operand": "-"
+              },
+              {
+                "operand": ""
+              },
+              {
+                "operand": "="
+              },
+              {
+                "operand": "700"
+              }
+            ],
+            "row4": [
+              {
+                "operand": "9000"
+              },
+              {
+                "operand": "-"
+              },
+              {
+                "operand": ""
+              },
+              {
+                "operand": "="
+              },
+              {
+                "operand": "7000"
+              }
+            ]
+          },
+          "answer": [
+            "2",
+            "20",
+            "200",
+            "2000"
+          ]
+        },
+        {
+          "questionNo": 15,
+          "question": "Sophie tracked the number of items sold in a subtraction pattern. Fill in the missing numbers to complete the pattern:",
+          "inputBox": {
+            "row1": [
+              {
+                "operand": "5"
+              },
+              {
+                "operand": "-"
+              },
+              {
+                "operand": "2"
+              },
+              {
+                "operand": "="
+              },
+              {
+                "operand": ""
+              }
+            ],
+            "row2": [
+              {
+                "operand": "50"
+              },
+              {
+                "operand": "-"
+              },
+              {
+                "operand": "20"
+              },
+              {
+                "operand": "="
+              },
+              {
+                "operand": ""
+              }
+            ],
+            "row3": [
+              {
+                "operand": "500"
+              },
+              {
+                "operand": "-"
+              },
+              {
+                "operand": "200"
+              },
+              {
+                "operand": "="
+              },
+              {
+                "operand": ""
+              }
+            ],
+            "row4": [
+              {
+                "operand": "5000"
+              },
+              {
+                "operand": "-"
+              },
+              {
+                "operand": "2000"
+              },
+              {
+                "operand": "="
+              },
+              {
+                "operand": ""
+              }
+            ]
+          },
+          "answer": [
+            "3",
+            "30",
+            "300",
+            "3000"
+          ]
+        }
+      ]
+    }
+  ]
+}
